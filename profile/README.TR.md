@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mythoside.com/tr">mythoside.com</a> · <a href="https://mythoside.com/tr#waitlist">Bekleme listesine katıl</a> · <a href="./README.md">English</a> · Türkçe
+  <a href="https://mythoside.com/tr">mythoside.com</a> · <a href="https://github.com/orgs/mythoside/projects/2">Yol Haritası</a> · <a href="https://mythoside.com/tr#waitlist">Bekleme listesine katıl</a> · <a href="./README.md">English</a> · Türkçe
 </p>
 
 Mythos, uzun kurgu için, çoğunlukla bir seri yazanlar için bir masaüstü uygulaması. Kitaplar, bölümler, karakterler, mekânlar ve zaman çizelgesi notları kendi diskindeki klasörlerde, YAML frontmatter'lı düz Markdown dosyaları olarak yan yana durur. Uygulama hepsini birlikte okur; bir karakterin hangi bölümlerde geçtiğini bilir.
@@ -32,8 +32,9 @@ Geliştirme süresince ücretsiz. İlk sürümle birlikte Mythos, bir yıllık g
 
 ## Katkıda bulun
 
+- Sırada ne var: [Mythos Yol Haritası](https://github.com/orgs/mythoside/projects/2)
 - Hatalar ve fikirler: [motor issue'ları](https://github.com/mythoside/mythoside-core/issues) · [uygulama issue'ları](https://github.com/mythoside/mythoside-ts/issues)
-- Sorular ve geri bildirim: [Discussions](https://github.com/mythoside/mythoside-core/discussions)
+- Sorular ve geri bildirim: [Discussions](https://github.com/orgs/mythoside/discussions)
 - Pull request'ten önce: [CONTRIBUTING.md](https://github.com/mythoside/.github/blob/main/CONTRIBUTING.md)
 
 ## İletişim

@@ -5,8 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Before opening a feature request, it's worth checking existing
-        [Discussions](https://github.com/mythoside/mythoside-core/discussions) — larger ideas (new panels, changes
+        Before opening a feature request, check the
+        [Mythos Roadmap](https://github.com/orgs/mythoside/projects/2) and existing
+        [Discussions](https://github.com/orgs/mythoside/discussions) — larger ideas (new panels, changes
         to the core file format, the free/Pro boundary) are usually easier to
         shape there before becoming a formal issue.
 

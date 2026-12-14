@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mythoside.com">mythoside.com</a> · <a href="https://mythoside.com/#waitlist">Join the waitlist</a> · English · <a href="./README.TR.md">Türkçe</a>
+  <a href="https://mythoside.com">mythoside.com</a> · <a href="https://github.com/orgs/mythoside/projects/2">Roadmap</a> · <a href="https://mythoside.com/#waitlist">Join the waitlist</a> · English · <a href="./README.TR.md">Türkçe</a>
 </p>
 
 Mythos is a desktop app for long fiction, usually a series. Books, chapters, characters, places and timeline notes live side by side as plain Markdown files with YAML frontmatter, in folders on your own disk. The app reads them together, so it knows which chapters a character appears in.
@@ -32,8 +32,9 @@ The first release comes to Windows and Linux, with macOS after. The price will b
 
 ## Get involved
 
+- What's next: [Mythos Roadmap](https://github.com/orgs/mythoside/projects/2)
 - Bugs and ideas: [engine issues](https://github.com/mythoside/mythoside-core/issues) · [app issues](https://github.com/mythoside/mythoside-ts/issues)
-- Questions and feedback: [Discussions](https://github.com/mythoside/mythoside-core/discussions)
+- Questions and feedback: [Discussions](https://github.com/orgs/mythoside/discussions)
 - Before a pull request: [CONTRIBUTING.md](https://github.com/mythoside/.github/blob/main/CONTRIBUTING.md)
 
 ## Contact

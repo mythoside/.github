@@ -1,7 +1,10 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 🗺️ Mythos Roadmap
+    url: https://github.com/orgs/mythoside/projects/2
+    about: See what already works and what we are building next.
   - name: 💬 Questions & general discussion
-    url: https://github.com/mythoside/mythoside-core/discussions
+    url: https://github.com/orgs/mythoside/discussions
     about: For questions, ideas you want to shape before formalizing, or just to say hi.
   - name: 🔒 Report a security vulnerability
     url: mailto:security@mythoside.com

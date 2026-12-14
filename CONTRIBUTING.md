@@ -11,14 +11,24 @@ maintained by a small team, so a bit of process up front saves everyone time.
   boundary between the free core and Pro features) are intentionally
   conservative about outside changes; checking first avoids wasted work on
   either side.
-- Check existing issues and Discussions before starting, to avoid duplicate
+- Check the [Mythos Roadmap](https://github.com/orgs/mythoside/projects/2), existing issues, and [Discussions](https://github.com/orgs/mythoside/discussions) before starting, to avoid duplicate
   effort.
 
 ## Development setup
 
-Detailed local setup instructions will be added here as the project
-stabilizes (Tauri + Node.js toolchain requirements, running the dev build,
-running tests).
+Mythos is split into two main repositories:
+
+- **Engine ([`mythoside-core`](https://github.com/mythoside/mythoside-core))** — Rust workspace (`cargo`):
+  ```bash
+  cargo build   # build library and the mythoside-core binary
+  cargo test    # run format, watcher, and JSON-RPC tests
+  ```
+- **Desktop app ([`mythoside-ts`](https://github.com/mythoside/mythoside-ts))** — Tauri v2 + Next.js (Node.js & Rust toolchain; on Linux, install the [Tauri WebKitGTK prerequisites](https://v2.tauri.app/start/prerequisites/#linux)):
+  ```bash
+  npm install
+  npm run tauri dev     # starts Next.js dev server and opens the desktop app
+  npm run tauri build   # builds installable bundles
+  ```
 
 ## Pull request guidelines
 
@@ -42,5 +52,5 @@ and may result in removal from the project's spaces.
 
 ## Questions
 
-Open a [Discussion](../../discussions) — general questions don't need to be
+Open a [Discussion](https://github.com/orgs/mythoside/discussions) — general questions don't need to be
 issues.
